@@ -1,0 +1,7 @@
+name=VR VIP Unlock
+summary=VirtualRegion 2.2.3 永久授权解锁 · 虚拟定位/环境修改模块（无需重签官方 APK）
+description=VirtualRegion 2.2.3 永久授权解锁模块（外部协同模块，需配合官方 VirtualRegion 2.2.3 使用）。解锁卡密弹窗与本地授权门禁，并桥接注入端 NativeSnapshotGate 快照门禁使系统与各目标 App 的真实虚拟环境（GPS 定位、区域、SIM、虚拟媒体、摇杆、隐藏应用）正常生效。
+version=1.0.0
+versionCode=1
+minApiVersion=100
+targetApiVersion=102
