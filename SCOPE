@@ -1,0 +1,9 @@
+[
+  "io.github.zhou6514ctrl.virtualregion",
+  "android",
+  "system",
+  "com.android.phone",
+  "com.android.bluetooth",
+  "com.google.android.bluetooth",
+  "com.google.android.gms"
+]
